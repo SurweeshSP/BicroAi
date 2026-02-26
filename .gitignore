@@ -1,0 +1,15 @@
+# Virtual Environments
+venv/
+cam_env/
+Auto/cam_env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pt
+*.pth
+
+# Environment files
+.env
